@@ -15,7 +15,7 @@
       </h3>
       <Picture
         width="w-[25rem]"
-        src="/images/oascfdiagram.webp"
+        src="/images/oascfdiagram.jpeg"
         alt="The OASCF Patent Diagram."
       />
       <div class="milestone-description">

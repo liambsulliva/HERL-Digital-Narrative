@@ -1,5 +1,5 @@
 <script lang="ts">
-  import banner from "/images/pittbanner.webp";
+  import banner from "/images/pittbanner.png";
   import { fade } from "svelte/transition";
 </script>
 

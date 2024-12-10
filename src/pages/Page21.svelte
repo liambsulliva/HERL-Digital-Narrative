@@ -12,7 +12,7 @@
       <div class="milestone-item">
         <Picture
           width="w-[15rem]"
-          src="/images/virtualseatingcoach.webp"
+          src="/images/virtualseatingcoach.jpeg"
           alt=""
         />
         <h3 class="milestone-title">VIRTUAL SEATING COACH</h3>

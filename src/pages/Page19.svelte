@@ -13,7 +13,7 @@
         <h3 class="milestone-title">PERSONAL VEHICLE PATENT</h3>
         <Picture
           width="w-[20rem]"
-          src="/images/patentdiagram.webp"
+          src="/images/patentdiagram.jpeg"
           alt="The Personal Vehicle Patent Diagram."
         />
         <div class="milestone-description">
