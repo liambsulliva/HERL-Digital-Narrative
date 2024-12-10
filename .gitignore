@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# HERL Webserver Preview
+htty
+
 # Editor directories and files
 .vscode
 .vscode/*
