@@ -25,7 +25,7 @@
 <div class="flex flex-col gap-2 {class_name}">
   {#if imageLoaded}
     <Lightbox>
-      <img {src} {alt} class="{width} object-contain m-auto" />
+      <img src={"." + src} {alt} class="{width} object-contain m-auto" />
     </Lightbox>
     {#if alt}
       <p class="text-sm text-gray-500 cursor-default">{alt}</p>
