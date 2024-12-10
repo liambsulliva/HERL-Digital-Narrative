@@ -13,7 +13,7 @@
         <div class="flex items-center gap-8">
           <Picture
             width="max-h-[50rem]"
-            src="/images/datalogger.jpeg"
+            src="./images/datalogger.jpeg"
             alt="Pre-HERL Manual Wheelchair use in 1991."
           />
           <div class="flex flex-col">

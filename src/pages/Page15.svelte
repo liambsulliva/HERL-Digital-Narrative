@@ -16,7 +16,7 @@
         </h3>
         <Picture
           width="w-[25rem]"
-          src="/images/evolution-of-wheelchair.jpeg"
+          src="./images/evolution-of-wheelchair.jpeg"
           alt="The evolution of wheelchair technology, right to left"
         />
         <Description

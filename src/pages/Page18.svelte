@@ -13,7 +13,7 @@
         <div class="flex flex-row items-center gap-8">
           <Picture
             width="w-[15rem]"
-            src="/images/warrior-transition-handbook.jpeg"
+            src="./images/warrior-transition-handbook.jpeg"
             alt="Medical Rehabilitation Handbook"
           />
           <div>

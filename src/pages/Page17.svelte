@@ -24,7 +24,7 @@
             />
           </div>
           <Picture
-            src="/images/2024_Cal_Copy_Page_16_Image_0001.jpeg"
+            src="./images/2024_Cal_Copy_Page_16_Image_0001.jpeg"
             alt="Care of the Combat Amputee Textbook."
             width="w-[50rem]"
           />
